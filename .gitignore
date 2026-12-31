@@ -1,0 +1,7 @@
+build/
+third_party/.deps-ready
+third_party/limine/
+third_party/limine-protocol/
+third_party/freestanding-c-hdrs/
+third_party/font8x8/
+tools/__pycache__/

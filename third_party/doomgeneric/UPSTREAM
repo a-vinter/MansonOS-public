@@ -1,0 +1,8 @@
+Project: doomgeneric
+Repository: https://github.com/ozkl/doomgeneric
+Commit: dcb7a8dbc7a16ce3dda29382ac9aae9d77d21284
+Archive-SHA256: 1bd3f7f26220494159a38d71f2847ec81b58d6bbd7c7c8d81b08993018001148
+License: GPL-2.0
+
+Only the generic/core C source set is vendored.  Host-specific SDL, X11,
+Windows, Emscripten, Linux-VT, Allegro, Soso and Sosox backends are omitted.

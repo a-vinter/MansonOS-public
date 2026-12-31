@@ -1,0 +1,3 @@
+# Preserve the pinned upstream tree byte-for-byte; MansonOS-owned code remains
+# subject to git diff --check's default whitespace policy.
+third_party/doomgeneric/** -whitespace
