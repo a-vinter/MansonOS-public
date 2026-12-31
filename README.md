@@ -29,3 +29,7 @@ The OS is VM-first. Networking, audio, POSIX applications and a general GPU stac
 See [userspace ABI](docs/userspace.md), [storage](docs/storage-architecture-2026-09-06.md) and [drivers](DRIVER_READINESS.md).
 
 MansonOS is MIT-licensed. The bundled DoomGeneric source retains its GPL license in `third_party/doomgeneric/LICENSE`.
+
+## Contributing
+
+PRs, fixes and improvements are welcome. Interested in maintaining this project? Open an issue.
